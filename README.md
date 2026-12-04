@@ -1,21 +1,21 @@
 # LootRollWindow
 
-Regroupe les rolls de butin d'un donjon ou d'un raid dans une seule fenêtre déplaçable, à la place des cadres séparés de l'interface d'origine.
+Groups dungeon and raid loot rolls into one movable window, instead of the separate frames from the default interface.
 
-![Fenêtre de rolls](screenshot.jpg)
+![Loot roll window](screenshot.jpg)
 
-Quand plusieurs objets partent en roll, chacun a son Need, sa Cupidité, son Désenchantement et son Pass. La ligne **All** en haut reprend ces quatre choix et les applique à tous les objets encore affichés. Pass sur tout ferme la fenêtre.
+Each item keeps Need, Greed, Disenchant, and Pass. The **All** row at the top applies that same choice to every item still listed. Pass on all closes the window.
 
-La fenêtre montre quatre objets, puis une barre de défilement. En dessous de quatre, elle se resserre sur le nombre d'objets. L'infobulle reste disponible sur l'icône et sur le nom. Un bouton inutilisable, par exemple un Need interdit, est grisé et le survol indique pourquoi. La position de la fenêtre est mémorisée.
+The window shows four items, then a scrollbar. With fewer than four, it shrinks to fit. The item tooltip stays available on the icon and on the name. A choice you cannot take, such as a forbidden Need, is greyed out and the tooltip explains why. The window position is saved.
 
-L'addon est écrit pour World of Warcraft 3.3.5 (Interface 30300).
+Built for World of Warcraft 3.3.5 (Interface 30300).
 
-## Commandes
+## Commands
 
-- `/lrw test` affiche un aperçu sans être en groupe. Un second `/lrw test` le ferme. Les clics de l'aperçu ne lancent aucun roll.
-- `/lrw reset` remet la fenêtre à gauche de l'écran.
-- `/lootroll` est un alias de `/lrw`.
+- `/lrw test` shows a preview without being in a group. Run it again to close the preview. Clicks in the preview do not send a roll.
+- `/lrw reset` moves the window back to the left side of the screen.
+- `/lootroll` is an alias of `/lrw`.
 
 ## Installation
 
-Copier le dossier `LootRollWindow` dans `Interface/AddOns`, puis taper `/reload` en jeu.
+Copy the `LootRollWindow` folder into `Interface/AddOns`, then type `/reload` in game. The release archive is already packed that way: extract it and place the folder in `AddOns`.

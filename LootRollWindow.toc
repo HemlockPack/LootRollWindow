@@ -1,6 +1,6 @@
 ## Interface: 30300
 ## Title: LootRollWindow
-## Notes: Rolls dans une fenêtre de butin. La croix passe sur tout.
+## Notes: Groups dungeon and raid loot rolls into one movable window.
 ## Author: Robin
 ## Version: 1.5.0
 ## SavedVariables: LootRollWindowDB
