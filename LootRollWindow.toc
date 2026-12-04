@@ -1,0 +1,8 @@
+## Interface: 30300
+## Title: LootRollWindow
+## Notes: Rolls dans une fenêtre de butin. La croix passe sur tout.
+## Author: Robin
+## Version: 1.5.0
+## SavedVariables: LootRollWindowDB
+
+LootRollWindow.lua
