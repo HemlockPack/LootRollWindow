@@ -664,22 +664,19 @@ local function CreateWindow()
   child:SetHeight(VIEW_H)
   scroll:SetScrollChild(child)
 
-  scrollbar = CreateFrame("Slider", "LootRollWindowScrollBar", window, "UIPanelScrollBarTemplate")
+  scrollbar = CreateFrame("Slider", "LootRollWindowScrollBar", window)
+  scrollbar:SetOrientation("VERTICAL")
   scrollbar:SetPoint("TOPLEFT", scroll, "TOPRIGHT", 4, -2)
   scrollbar:SetPoint("BOTTOMLEFT", scroll, "BOTTOMRIGHT", 4, 2)
   scrollbar:SetWidth(BAR_W)
+  scrollbar:SetThumbTexture("Interface\\Buttons\\UI-ScrollBar-Knob")
+  scrollbar:SetScript("OnValueChanged", function(_, value)
+    scroll:SetVerticalScroll(value or 0)
+  end)
   scrollbar:SetMinMaxValues(0, 0)
   scrollbar:SetValueStep(1)
   scrollbar:SetValue(0)
   scrollbar:Hide()
-  scrollbar:SetScript("OnValueChanged", function(_, value)
-    scroll:SetVerticalScroll(value or 0)
-  end)
-
-  local up = _G["LootRollWindowScrollBarScrollUpButton"]
-  local down = _G["LootRollWindowScrollBarScrollDownButton"]
-  if up then up:Hide() end
-  if down then down:Hide() end
 
   local thumb = scrollbar:GetThumbTexture()
   if thumb then

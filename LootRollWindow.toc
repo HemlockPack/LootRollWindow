@@ -2,7 +2,7 @@
 ## Title: LootRollWindow
 ## Notes: Groups dungeon and raid loot rolls into one movable window.
 ## Author: Robin
-## Version: 1.5.0
+## Version: 1.5.1
 ## SavedVariables: LootRollWindowDB
 
 LootRollWindow.lua
