@@ -2,7 +2,7 @@
 
 Groups dungeon and raid loot rolls into one movable window, instead of the separate frames from the default interface.
 
-![Loot roll window](screenshot.jpg)
+![Loot roll window](screenshot.png)
 
 Each item keeps Need, Greed, Disenchant, and Pass. The **All** row at the top applies that same choice to every item still listed. Pass on all closes the window.
 
